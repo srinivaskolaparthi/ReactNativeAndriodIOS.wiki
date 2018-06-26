@@ -9,12 +9,13 @@ For Android $ react-native log-android
 
 <b>Debugging React Native Apps</b>
 -------------------------------------------------------------
+<pre>
 To debug the javascript code of your react app do the following:
 >Run your application in the iOS simulator.
 >Press Command + D and a webpage should open up at http://localhost:8081/debugger-ui. (Chrome only for now) or use the Shake Gesture
 >Enable Pause On Caught Exceptions for a better debugging experience.
 >Press Command + Option + I to open the Chrome Developer tools, or open it via View -> Developer -> Developer Tools.
 >You should now be able to debug as you normally would.
-
+</pre>
 
 
