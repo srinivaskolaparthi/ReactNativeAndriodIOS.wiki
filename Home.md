@@ -1,6 +1,5 @@
 How React Native works?
-In the previous blog post, we built starter app which Displays “GeeksForGeeks is Awesome!” text and learned some JavaScript code using React Native platform.
-
+--------------------------------------------
 But what happens in the low level code, in the native project?
 So before digging into React Native Examples, Lets first know what exactly happens in the low level code.
 
@@ -19,8 +18,8 @@ One exception are the native views that happen completely in UI thread, for exam
 3) Native Modules Thread: Sometimes an app needs access to platform API, and this happens as part of native module thread.
 4) Render Thread : Only in Android L (5.0), react native render thread is used to generate actual OpenGL commands used to draw your UI.
 
-Process involved in working of React Native
-
+Process involved in working of React Native:
+---------------------------------------------------
 1) At the first start of the app, the main thread starts execution and starts loading JS bundles.
 2) When JavaScript code has been loaded successfully, the main thread sends it to another JS thread because when JS does some heavy calculations stuff the thread for a while, the UI thread will not suffer at all any time.
 3) When React start rendering Reconciler starts “diffing”, and when it generates a new virtual DOM(layout) it sends changes to another thread(Shadow thread).
