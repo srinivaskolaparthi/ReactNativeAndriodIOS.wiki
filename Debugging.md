@@ -17,5 +17,10 @@ To debug the javascript code of your react app do the following:
 >Press Command + Option + I to open the Chrome Developer tools, or open it via View -> Developer -> Developer Tools.
 >You should now be able to debug as you normally would.
 </pre>
+-------------------------------------------------------------
+Unable to install react-native project using yarn.Command yarn add react-native --exact failed.
+Sol)Issue the below command.
+npm config set registry "https://registry.npmjs.org"
+
 
 
